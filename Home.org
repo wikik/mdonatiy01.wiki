@@ -4,5 +4,5 @@
 
 —————————————————————
 
-[[https://www.google.com.sa][|Google|]]
+<p>[[https://www.google.com.sa][|Google|]]</p>
 [[https://masar.sa/][|MASAR|]]
