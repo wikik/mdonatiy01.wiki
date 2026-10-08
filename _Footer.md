@@ -1,0 +1,1 @@
+[قوقل](https://www.google.com.sa)
